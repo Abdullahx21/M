@@ -1,0 +1,443 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-sans)}
+.wrap{padding:1rem 0}
+.tab-bar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1.5rem}
+.tab{padding:7px 14px;border-radius:20px;border:0.5px solid var(--color-border-secondary);font-size:13px;cursor:pointer;background:var(--color-background-primary);color:var(--color-text-secondary);transition:all .2s}
+.tab.active{background:var(--color-text-primary);color:var(--color-background-primary);border-color:transparent}
+.section{display:none}
+.section.active{display:block}
+.card{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1.25rem;margin-bottom:1rem}
+.card-title{font-size:15px;font-weight:500;color:var(--color-text-primary);margin-bottom:.75rem;display:flex;align-items:center;gap:8px}
+.badge{font-size:11px;padding:2px 8px;border-radius:10px;font-weight:400}
+.badge-blue{background:var(--color-background-info);color:var(--color-text-info)}
+.badge-green{background:var(--color-background-success);color:var(--color-text-success)}
+.badge-amber{background:var(--color-background-warning);color:var(--color-text-warning)}
+.badge-red{background:var(--color-background-danger);color:var(--color-text-danger)}
+.rule{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:.75rem 1rem;margin-bottom:.6rem;font-size:14px;color:var(--color-text-primary);line-height:1.6}
+.rule b{font-weight:500}
+.ex{border-left:2px solid var(--color-border-info);padding:.5rem .75rem;margin:.5rem 0;font-size:13px;color:var(--color-text-secondary);line-height:1.7}
+.ex .q{color:var(--color-text-primary);font-weight:500}
+.ex .a{color:var(--color-text-success)}
+.formula{background:var(--color-background-warning);border-radius:var(--border-radius-md);padding:.6rem 1rem;font-size:13px;color:var(--color-text-warning);font-weight:500;margin:.5rem 0;text-align:center}
+.table-w{overflow-x:auto;margin:.5rem 0}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:var(--color-background-secondary);padding:7px 10px;text-align:left;font-weight:500;color:var(--color-text-primary);border-bottom:0.5px solid var(--color-border-secondary)}
+td{padding:7px 10px;border-bottom:0.5px solid var(--color-border-tertiary);color:var(--color-text-primary);line-height:1.5}
+tr:last-child td{border-bottom:none}
+.tip{border:0.5px solid var(--color-border-warning);background:var(--color-background-warning);border-radius:var(--border-radius-md);padding:.6rem 1rem;font-size:13px;color:var(--color-text-warning);margin:.5rem 0}
+.tip b{font-weight:500}
+.sep{height:0.5px;background:var(--color-border-tertiary);margin:1rem 0}
+h3{font-size:14px;font-weight:500;color:var(--color-text-secondary);margin-bottom:.5rem;margin-top:.75rem}
+</style>
+<div class="wrap">
+<div class="tab-bar">
+  <button class="tab active" onclick="show('passive')">Passive Voice</button>
+  <button class="tab" onclick="show('reported')">Reported Speech</button>
+  <button class="tab" onclick="show('relative')">Relative Clauses</button>
+  <button class="tab" onclick="show('report')">Activity Report</button>
+  <button class="tab" onclick="show('vocab')">Vocabulary</button>
+  <button class="tab" onclick="show('past')">أسئلة الفاينل</button>
+</div>
+
+<!-- PASSIVE -->
+<div id="passive" class="section active">
+  <div class="card">
+    <div class="card-title">الصيغة الأساسية <span class="badge badge-blue">الأهم</span></div>
+    <div class="formula">Subject + be (بنفس زمن الفعل) + Verb 3 + (by + agent)</div>
+    <div class="rule">✅ الـ agent (by ...) اختياري — تحذفه لو مش مهم مين عمل الفعل</div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">جدول الأزمنة — احفظه!</div>
+    <div class="table-w">
+    <table>
+      <tr><th>الزمن</th><th>Active</th><th>Passive</th></tr>
+      <tr><td>Present Simple</td><td>He opens</td><td>is / am / are + opened</td></tr>
+      <tr><td>Past Simple</td><td>He opened</td><td>was / were + opened</td></tr>
+      <tr><td>Present Perfect</td><td>He has opened</td><td>has / have + been + opened</td></tr>
+      <tr><td>Past Perfect</td><td>He had opened</td><td>had + been + opened</td></tr>
+      <tr><td>Future / Modal</td><td>will / should / must open</td><td>will / should / must + be + opened</td></tr>
+      <tr><td>Present Continuous</td><td>He is opening</td><td>is / are + being + opened</td></tr>
+    </table>
+    </div>
+    <div class="tip"><b>تلميح سريع:</b> شوف الفعل في الجملة الأصلية ← حدد زمنه ← استخدم نفس الـ be</div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">خطوات التحويل (5 خطوات من الامتحان)</div>
+    <div class="rule"><b>Step 1:</b> اكتب الـ Object بصفته Subject الجديد</div>
+    <div class="rule"><b>Step 2:</b> لو في helping verb في الجملة الأصلية، انقله مباشرة</div>
+    <div class="rule"><b>Step 3:</b> أضف be بنفس زمن الفعل الأصلي</div>
+    <div class="rule"><b>Step 4:</b> حوّل الفعل إلى Verb 3</div>
+    <div class="rule"><b>Step 5:</b> أضف by + agent (لو ضروري)</div>
+    <div class="sep"></div>
+    <h3>أمثلة من الامتحانات</h3>
+    <div class="ex">
+      <div class="q">Mercedes Benz makes luxury cars.</div>
+      <div class="a">→ Luxury cars are made by Mercedes Benz.</div>
+    </div>
+    <div class="ex">
+      <div class="q">The student studies English.</div>
+      <div class="a">→ English is studied by the student.</div>
+    </div>
+    <div class="ex">
+      <div class="q">Waleed should write a memo.</div>
+      <div class="a">→ A memo should be written by Waleed.</div>
+    </div>
+    <div class="ex">
+      <div class="q">Hamad helped Danny and Roberto at their school.</div>
+      <div class="a">→ Danny and Roberto were helped at their school by Hamad.</div>
+    </div>
+    <div class="ex">
+      <div class="q">FC Barcelona have won all the matches.</div>
+      <div class="a">→ All the matches have been won by FC Barcelona.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">اختيار صح/غلط سريع</div>
+    <div class="ex">
+      <div class="q">The bad guy was arrested by the police. ✅</div>
+      <div class="a">صح — was + verb3 + by</div>
+    </div>
+    <div class="ex">
+      <div class="q">The bad guy arrested by the police. ❌</div>
+      <div class="a">غلط — ناقص was</div>
+    </div>
+    <div class="ex">
+      <div class="q">A phone was bought by him. ✅</div>
+      <div class="a">صح — him مو he بعد by</div>
+    </div>
+  </div>
+</div>
+
+<!-- REPORTED SPEECH -->
+<div id="reported" class="section">
+  <div class="card">
+    <div class="card-title">الفكرة الأساسية <span class="badge badge-green">Reported Speech</span></div>
+    <div class="rule">عند النقل: <b>تراجع الزمن خطوة للماضي</b> وتغير الضمائر</div>
+    <div class="formula">Direct: "I am tired." → Reported: He said that he WAS tired.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">جدول تغيير الزمن</div>
+    <div class="table-w">
+    <table>
+      <tr><th>Direct</th><th>Reported</th></tr>
+      <tr><td>am / is / are</td><td>was / were</td></tr>
+      <tr><td>was / were</td><td>had been</td></tr>
+      <tr><td>do / does</td><td>did</td></tr>
+      <tr><td>did</td><td>had done</td></tr>
+      <tr><td>have / has</td><td>had</td></tr>
+      <tr><td>will</td><td>would</td></tr>
+      <tr><td>can</td><td>could</td></tr>
+      <tr><td>may</td><td>might</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">تغيير الزمان والمكان (من الامتحان)</div>
+    <div class="table-w">
+    <table>
+      <tr><th>Direct</th><th>Reported</th></tr>
+      <tr><td>today</td><td>that day</td></tr>
+      <tr><td>yesterday</td><td>the day before</td></tr>
+      <tr><td>now</td><td>then / at the moment</td></tr>
+      <tr><td>last week</td><td>the week before</td></tr>
+      <tr><td>tomorrow</td><td>the next day</td></tr>
+      <tr><td>here</td><td>there</td></tr>
+      <tr><td>this</td><td>that</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Reported Statements — جمل الإخبار</div>
+    <div class="formula">Subject + said (that) + جملة بزمن متراجع</div>
+    <div class="ex">
+      <div class="q">"I have a lot of work," Bader said.</div>
+      <div class="a">→ Bader said that he had a lot of work.</div>
+    </div>
+    <div class="ex">
+      <div class="q">Thamer said, "I don't want to go to the mall."</div>
+      <div class="a">→ Thamer said that he didn't want to go to the mall.</div>
+    </div>
+    <div class="ex">
+      <div class="q">"I was so tired last night," Abdulwahab told us.</div>
+      <div class="a">→ Abdulwahab told us that he had been so tired the night before.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Reported Questions — الأسئلة المنقولة</div>
+    <div class="rule"><b>Yes/No question:</b> نستخدم if / whether</div>
+    <div class="formula">asked + if/whether + Subject + Verb (بدون ?)</div>
+    <div class="ex">
+      <div class="q">Kate asked, "Are you Tom's cousin?"</div>
+      <div class="a">→ Kate asked me if I was Tom's cousin.</div>
+    </div>
+    <div class="rule"><b>Wh- question:</b> نبقي أداة السؤال</div>
+    <div class="formula">asked + wh- word + Subject + Verb (بدون ?)</div>
+    <div class="ex">
+      <div class="q">"How often do you watch TV?" he asked.</div>
+      <div class="a">→ He asked me how often I watched TV.</div>
+    </div>
+    <div class="tip"><b>مهم:</b> لا علامة استفهام (?) في الجملة المنقولة + لا انقلاب في الترتيب</div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">أسئلة الاختيار من الامتحان</div>
+    <div class="ex">
+      <div class="q">"I saw a movie today," Ibrahim said. — الصح؟</div>
+      <div class="a">✅ Ibrahim said that he saw a movie THAT DAY (مو today)</div>
+    </div>
+    <div class="ex">
+      <div class="q">Omar asked Talal if he had any money. — الصح؟</div>
+      <div class="a">✅ if he had (مو if him had)</div>
+    </div>
+  </div>
+</div>
+
+<!-- RELATIVE CLAUSES -->
+<div id="relative" class="section">
+  <div class="card">
+    <div class="card-title">النوعان الرئيسيان</div>
+    <div class="table-w">
+    <table>
+      <tr><th></th><th>Defining</th><th>Non-Defining</th></tr>
+      <tr><td>الفكرة</td><td>معلومة ضرورية</td><td>معلومة إضافية</td></tr>
+      <tr><td>الفاصلة</td><td>❌ بدون فاصلة</td><td>✅ بفاصلة , ,</td></tr>
+      <tr><td>that</td><td>✅ يجوز</td><td>❌ لا يجوز</td></tr>
+      <tr><td>who/which</td><td>✅</td><td>✅</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">متى نستخدم Who / Which / Whom؟</div>
+    <div class="rule"><b>who</b> = للأشخاص (subject)</div>
+    <div class="rule"><b>which</b> = للأشياء والحيوانات</div>
+    <div class="rule"><b>whom</b> = للأشخاص (object) — مثال: with whom, for whom</div>
+    <div class="tip"><b>تذكر:</b> في Non-Defining — لا تستخدم that أبداً!</div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Defining — أمثلة من الامتحان</div>
+    <div class="ex">
+      <div class="q">I have a friend. He lives in Jeddah.</div>
+      <div class="a">→ I have a friend who lives in Jeddah.</div>
+    </div>
+    <div class="ex">
+      <div class="q">Bandar has a car. It is red.</div>
+      <div class="a">→ Bandar has a car which is red.</div>
+    </div>
+    <div class="ex">
+      <div class="q">A teacher is a person who helps students learn. ✅</div>
+      <div class="a">← الإجابة الصحيحة في الاختبار</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Non-Defining — أمثلة من الامتحان</div>
+    <div class="ex">
+      <div class="q">The food was very hot. He ate it slowly.</div>
+      <div class="a">→ The food, which he ate slowly, was very hot.</div>
+    </div>
+    <div class="ex">
+      <div class="q">Lionel Messi, who plays for Argentina, is a famous football player. ✅</div>
+      <div class="a">← الإجابة الصحيحة — لاحظ الفواصل!</div>
+    </div>
+    <div class="ex">
+      <div class="q">We had coffee with the family _____ we met at the airport.</div>
+      <div class="a">→ whom we met at the airport ✅ (لأنه object)</div>
+    </div>
+  </div>
+</div>
+
+<!-- ACTIVITY REPORT -->
+<div id="report" class="section">
+  <div class="card">
+    <div class="card-title">هيكل التقرير <span class="badge badge-amber">20 علامة</span></div>
+    <div class="rule"><b>Header:</b> By / Title / Date / Subject</div>
+    <div class="rule"><b>Introduction:</b> لماذا ذهبت؟ (جملة أو جملتين بالماضي)</div>
+    <div class="rule"><b>Morning / Afternoon / Evening:</b> ما حصل بالترتيب</div>
+    <div class="rule"><b>Conclusion:</b> رأيك + توصية</div>
+    <div class="tip"><b>قواعد مهمة:</b> Past Simple فقط ✅ | جمل كاملة ✅ | لا تترك معلومة ✅</div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">نموذج كامل — مثال الامتحان (Messi / Stadium)</div>
+    <div class="rule" style="font-size:13px;line-height:1.8">
+      <b>By:</b> Sports Manager, King Fahad International Stadium<br>
+      <b>Subject:</b> Visit of Lionel Messi and Argentina Coach<br>
+      <b>Date:</b> January 22–23, 2022<br><br>
+      <b>Introduction:</b><br>
+      I was responsible for receiving Mr. Lionel Messi and the Argentina coach in preparation for the upcoming football match between Saudi Arabia and Argentina.<br><br>
+      <b>Monday, January 22 (Evening):</b><br>
+      Mr. Messi and the Argentina coach were picked up from King Abdulaziz International Airport. They were then driven to the Hilton Riyadh Hotel.<br><br>
+      <b>Tuesday, January 23 (Morning):</b><br>
+      I met Mr. Messi and the coach for breakfast at the hotel from 7:30 to 9:00 am. After that, we drove to King Fahad Stadium and toured the facilities. Lunch consisted of Middle Eastern and Argentinian food, followed by a presentation and coffee break.<br><br>
+      <b>Afternoon:</b><br>
+      Football practice was held with the Saudi Arabia national team. Photographs were taken with the players.<br><br>
+      <b>Evening:</b><br>
+      A dinner party was held at the hotel with players from both teams and representatives of the Royal Family.<br><br>
+      <b>In conclusion,</b> the visit was successful and both parties agreed to play the match. I recommend continuing this type of meeting to strengthen relations.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">عبارات مفيدة للتقرير</div>
+    <div class="ex">
+      <div class="q">للمقدمة:</div>
+      <div class="a">On [date], I attended... / I was responsible for... / The purpose of the visit was to...</div>
+    </div>
+    <div class="ex">
+      <div class="q">للسرد:</div>
+      <div class="a">After that... / Following this... / We then... / In the afternoon...</div>
+    </div>
+    <div class="ex">
+      <div class="q">للخاتمة:</div>
+      <div class="a">In conclusion, the visit was [successful/enjoyable]... / I recommend that...</div>
+    </div>
+  </div>
+</div>
+
+<!-- VOCAB -->
+<div id="vocab" class="section">
+  <div class="card">
+    <div class="card-title">مفردات الامتحان — ربطها بمعناها</div>
+    <div class="table-w">
+    <table>
+      <tr><th>الكلمة</th><th>المعنى</th><th>الذاكرة السريعة</th></tr>
+      <tr><td>Analyse</td><td>يحلل — يفكر بعناية</td><td>تحليل</td></tr>
+      <tr><td>Orderly</td><td>منظم — مرتب</td><td>Order = نظام</td></tr>
+      <tr><td>Vary</td><td>يتغير / يتنوع</td><td>variety = تنوع</td></tr>
+      <tr><td>Proofread</td><td>مراجعة الكتابة للأخطاء</td><td>proof = إثبات</td></tr>
+      <tr><td>Standard</td><td>المعيار / المقبول عادةً</td><td>standard = مستوى</td></tr>
+      <tr><td>Conduct</td><td>سلوك الشخص</td><td>سلوك</td></tr>
+      <tr><td>Agenda</td><td>قائمة موضوعات الاجتماع</td><td>أجندة</td></tr>
+      <tr><td>Duties</td><td>الواجبات / المهام</td><td>duty = واجب</td></tr>
+      <tr><td>Problem-solving</td><td>إيجاد الحلول</td><td>حل مشاكل</td></tr>
+      <tr><td>Objective</td><td>موضوعي / غير متأثر بمشاعر</td><td>object = شيء خارجي</td></tr>
+      <tr><td>Deteriorate</td><td>يسوء / يتدهور</td><td>to become worse</td></tr>
+      <tr><td>Periodically</td><td>بشكل دوري / منتظم</td><td>period = فترة</td></tr>
+      <tr><td>Divert</td><td>يغير الاتجاه</td><td>diversion = انحراف</td></tr>
+      <tr><td>Draft</td><td>نسخة أولية / مسودة</td><td>preliminary version</td></tr>
+      <tr><td>Report</td><td>يُبلّغ / يُعلم بشيء</td><td>to give information</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">True / False — من الامتحان</div>
+    <div class="ex">
+      <div class="q">A comma is used in a Defining relative clause.</div>
+      <div class="a">❌ FALSE — الفاصلة في Non-Defining فقط</div>
+    </div>
+    <div class="ex">
+      <div class="q">All active tenses can be made passive.</div>
+      <div class="a">❌ FALSE — مو كل الأزمنة تصير passive</div>
+    </div>
+    <div class="ex">
+      <div class="q">The conjunction "that" is used with Reported Questions.</div>
+      <div class="a">❌ FALSE — نستخدم if/whether مع الأسئلة</div>
+    </div>
+    <div class="ex">
+      <div class="q">Quotation marks are used in Direct Speech.</div>
+      <div class="a">✅ TRUE — الكلام المباشر فيه " "</div>
+    </div>
+    <div class="ex">
+      <div class="q">Minutes of a secretary's report are written in reported speech.</div>
+      <div class="a">✅ TRUE — محاضر الاجتماعات بالكلام غير المباشر</div>
+    </div>
+  </div>
+</div>
+
+<!-- PAST EXAMS -->
+<div id="past" class="section">
+  <div class="card">
+    <div class="card-title">أسئلة متكررة — Passive <span class="badge badge-red">مهم</span></div>
+    <div class="ex">
+      <div class="q">Ms. Fatima took Amal to the university. [Passive]</div>
+      <div class="a">→ Amal was taken to the university by Ms. Fatima.</div>
+    </div>
+    <div class="ex">
+      <div class="q">People like shopping. [Passive]</div>
+      <div class="a">→ Shopping is liked by people.</div>
+    </div>
+    <div class="ex">
+      <div class="q">The worker is repairing the door. [Passive]</div>
+      <div class="a">→ The door is being repaired (by the worker).</div>
+    </div>
+    <div class="ex">
+      <div class="q">Has the surgeon performed the operation? [Passive]</div>
+      <div class="a">→ Has the operation been performed (by the surgeon)?</div>
+    </div>
+    <div class="ex">
+      <div class="q">JDT ___ (should + make) HBCC's principal supplier. [Passive]</div>
+      <div class="a">→ should be made ✅</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">أسئلة متكررة — Reported Speech</div>
+    <div class="ex">
+      <div class="q">Mary told her husband, 'I'll come as soon as I'm ready.'</div>
+      <div class="a">→ Mary told her husband that she would come as soon as she was ready.</div>
+    </div>
+    <div class="ex">
+      <div class="q">"I have some books that you can read," Maryam stated.</div>
+      <div class="a">→ Maryam stated that she had some books that I could read.</div>
+    </div>
+    <div class="ex">
+      <div class="q">Jenny said, 'I went to the library.' [من أسئلة Miss Marwa]</div>
+      <div class="a">→ Jenny said that she had gone to the library. ✅</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">أسئلة متكررة — Relative Clauses</div>
+    <div class="ex">
+      <div class="q">That chair, which I bought last month, was very expensive. — نوعه؟</div>
+      <div class="a">→ Non-Defining (بفواصل) ✅</div>
+    </div>
+    <div class="ex">
+      <div class="q">The movie I saw yesterday was good. — نوعه؟</div>
+      <div class="a">→ Defining (بدون فاصلة) ✅</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">ترتيب خطوات الـ Reporting Process</div>
+    <div class="formula">Planning → Data Gathering & Analysis → Writing</div>
+    <div class="rule">✅ Define purpose = Planning | Collect data = Data gathering | Draft = Writing</div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">ترتيب خطوات كتابة المقترح (Proposal)</div>
+    <div class="formula">Subject → Background → Objectives → Procedures → Summary</div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">معلومات ثابتة تظهر دايم</div>
+    <div class="rule">📌 <b>Direct Speech</b> يعطي الكلام الحرفي بين " "</div>
+    <div class="rule">📌 <b>Memo</b> يبدأ بـ: audience, writer, date, subject</div>
+    <div class="rule">📌 <b>Reports must be orderly and objective</b></div>
+    <div class="rule">📌 <b>Reports need to aid in decision-making and problem-solving</b></div>
+    <div class="rule">📌 <b>Draft</b> = preliminary version (نسخة أولية)</div>
+    <div class="rule">📌 <b>الـ main clause</b> = الجملة الأساسية | <b>subordinate</b> = الثانوية (because...)</div>
+  </div>
+</div>
+
+</div>
+<script>
+function show(id){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
